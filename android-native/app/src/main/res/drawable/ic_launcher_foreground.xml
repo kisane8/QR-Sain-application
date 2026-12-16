@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Scaled and optically centered inside the 72dp adaptive safe zone -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.72"
+        android:scaleY="0.72"
+        android:translateY="-1.4">
+        <!-- Shield silhouette -->
+        <path
+            android:fillColor="#064E3B"
+            android:pathData="M54,22L28,33v21c0,16.5 11.1,31.9 26,36c14.9,-4.1 26,-19.5 26,-36V33L54,22z" />
+        <!-- Inner QR finder square accent -->
+        <path
+            android:fillColor="#D1FAE5"
+            android:pathData="M43,43h9v9h-9zM56,43h9v9h-9zM43,56h9v9h-9zM58,58h5v5h-5z" />
+    </group>
+</vector>

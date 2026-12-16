@@ -1,0 +1,176 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/atkinson-hyperlegible-latin-ext-400.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D1, U+02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/atkinson-hyperlegible-latin-400.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/atkinson-hyperlegible-latin-ext-700.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D1, U+02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/atkinson-hyperlegible-latin-700.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD;
+}
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color-scheme: light;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  html.reading-comfort {
+    --font-display: "Atkinson Hyperlegible", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-sans: "Atkinson Hyperlegible", "DM Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button {
+    color: inherit;
+    background-color: transparent;
+  }
+
+  :focus-visible {
+    outline: 2px solid #34D399;
+    outline-offset: 2px;
+  }
+}
+
+@supports not (background-color: color-mix(in oklab, white 50%, black)) {
+  .bg-white\/95 { background-color: rgba(255, 255, 255, 0.96); }
+  .bg-white\/85 { background-color: rgba(255, 255, 255, 0.88); }
+  .bg-white\/80 { background-color: rgba(255, 255, 255, 0.82); }
+  .bg-white\/75 { background-color: rgba(255, 255, 255, 0.78); }
+  .bg-slate-50\/70,
+  .bg-slate-50\/80,
+  .bg-slate-50\/90 { background-color: #f8fafc; }
+  .bg-slate-100\/80 { background-color: #f1f5f9; }
+  .bg-slate-200\/80 { background-color: #e2e8f0; }
+}
+
+html.reading-comfort body {
+  letter-spacing: 0.04em;
+  word-spacing: 0.14em;
+  line-height: 1.7;
+}
+
+html.reading-comfort .font-mono {
+  font-family: "Atkinson Hyperlegible", var(--font-mono);
+  letter-spacing: 0.045em;
+  word-spacing: 0.1em;
+}
+
+html.reading-comfort .text-\[11px\] {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+html.reading-comfort .text-xs {
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+html.reading-comfort:not(.dark) body,
+html.reading-comfort:not(.dark) .bg-\[\#F3F4F6\] {
+  background-color: #EFECE1;
+}
+
+html.reading-comfort:not(.dark) .bg-white,
+html.reading-comfort:not(.dark) .bg-\[\#FFFFFF\] {
+  background-color: #FAF7EE;
+}
+
+html.reading-comfort:not(.dark) .bg-white\/95 {
+  background-color: rgba(250, 247, 238, 0.96);
+}
+
+html.reading-comfort:not(.dark) .bg-white\/85 {
+  background-color: rgba(250, 247, 238, 0.9);
+}
+
+html.reading-comfort:not(.dark) .bg-white\/80 {
+  background-color: rgba(250, 247, 238, 0.86);
+}
+
+html.reading-comfort:not(.dark) .bg-white\/75 {
+  background-color: rgba(250, 247, 238, 0.82);
+}
+
+html.reading-comfort:not(.dark) .bg-slate-50\/70,
+html.reading-comfort:not(.dark) .bg-slate-50\/80,
+html.reading-comfort:not(.dark) .bg-slate-50\/90,
+html.reading-comfort:not(.dark) .bg-slate-100\/80 {
+  background-color: #F3EFE2;
+}
+
+html.reading-comfort:not(.dark) img.bg-white,
+html.reading-comfort:not(.dark) .qr-quiet-zone {
+  background-color: #FFFFFF;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+@keyframes scan-indeterminate {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(300%);
+  }
+}
+
+.animate-scan-progress {
+  animation: scan-indeterminate 1.25s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

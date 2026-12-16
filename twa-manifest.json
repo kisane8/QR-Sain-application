@@ -1,0 +1,31 @@
+{
+  "packageId": "qr.sain.myapp",
+  "host": "REMPLACER_PAR_VOTRE_DOMAINE_HTTPS",
+  "name": "QR Sain",
+  "launcherName": "QR Sain",
+  "display": "standalone",
+  "themeColor": "#34D399",
+  "themeColorDark": "#0F172A",
+  "navigationColor": "#FFFFFF",
+  "navigationColorDark": "#0F172A",
+  "backgroundColor": "#F6F8FA",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://REMPLACER_PAR_VOTRE_DOMAINE_HTTPS/pwa-512x512.png",
+  "maskableIconUrl": "https://REMPLACER_PAR_VOTRE_DOMAINE_HTTPS/pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "qrsain"
+  },
+  "appVersionCode": 1,
+  "appVersionName": "1.0.0",
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://REMPLACER_PAR_VOTRE_DOMAINE_HTTPS/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "orientation": "portrait",
+  "isChromeOSOnly": false,
+  "minSdkVersion": 21
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>QR Sain — Détecteur QR Anti-Phishing</title>
+    <meta name="description" content="Scannez un QR code et analysez les liens malveillants sans les ouvrir, via des API publiques gratuites." />
+    <meta property="og:title" content="QR Sain — Détecteur QR Anti-Phishing" />
+    <meta property="og:description" content="Scannez un QR code et analysez les liens malveillants sans les ouvrir, via des API publiques gratuites." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#34D399" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="QR Sain" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('qrsain_theme') || localStorage.getItem('scansur_theme');
+          var isDark = saved === 'dark' || ((!saved || saved === 'auto') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';
+          var schemeMeta = document.querySelector('meta[name="color-scheme"]');
+          if (schemeMeta) schemeMeta.setAttribute('content', isDark ? 'dark' : 'light');
+          if (isDark) document.documentElement.classList.add('dark');
+          if (localStorage.getItem('qrsain_reading_comfort') === '1') {
+            document.documentElement.classList.add('reading-comfort');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F3F4F6] text-slate-900 dark:bg-[#0B111A] dark:text-slate-100 antialiased selection:bg-[#D1FAE5] selection:text-emerald-950 dark:selection:bg-[#34D399]/25 dark:selection:text-[#D1FAE5]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

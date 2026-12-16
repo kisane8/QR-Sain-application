@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Politique de confidentialité (RGPD) — QR Sain</title>
+    <meta
+      name="description"
+      content="Politique de confidentialité conforme au RGPD et à la loi Informatique et Libertés pour l'application QR Sain."
+    />
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #f8fafc;
+        color: #000000;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        line-height: 1.65;
+      }
+      .wrap {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 24px 16px 56px;
+      }
+      .back {
+        display: inline-block;
+        margin-bottom: 16px;
+        padding: 10px 14px;
+        border: 1px solid #000000;
+        border-radius: 10px;
+        background-color: #ffffff;
+        color: #000000;
+        font-size: 0.95rem;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      main {
+        background-color: #ffffff;
+        border: 1px solid #cbd5e1;
+        border-radius: 18px;
+        padding: 28px 24px;
+        color: #000000;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 1.55rem;
+        color: #000000;
+      }
+      h2 {
+        margin: 26px 0 8px;
+        font-size: 1.12rem;
+        color: #000000;
+      }
+      p,
+      li {
+        margin: 0 0 10px;
+        color: #000000;
+        font-size: 0.97rem;
+      }
+      ul {
+        margin: 0 0 12px;
+        padding-left: 22px;
+      }
+      .meta {
+        margin-bottom: 20px;
+        font-size: 0.9rem;
+        color: #000000;
+      }
+      a {
+        color: #000000;
+        text-decoration: underline;
+      }
+      code {
+        background-color: #f1f5f9;
+        color: #000000;
+        padding: 2px 5px;
+        border-radius: 4px;
+        font-size: 0.9em;
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid #cbd5e1;
+        margin: 30px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <a class="back" href="/">← Retour à QR Sain</a>
+      <main>
+        <h1>Politique de confidentialité (RGPD) — QR Sain</h1>
+        <p class="meta">
+          Dernière mise à jour : 16 décembre 2026 · Éditeur et responsable du traitement : Denis Ret
+        </p>
+
+        <p>
+          La présente politique de confidentialité explique comment l’application
+          <strong>QR Sain</strong> traite vos données conformément au
+          <strong>Règlement Général sur la Protection des Données (RGPD — Règlement UE 2016/679)</strong>
+          et à la loi française <strong>Informatique et Libertés</strong>.
+        </p>
+
+        <h2>1. Responsable du traitement</h2>
+        <p>
+          L’application QR Sain est développée et éditée à titre personnel (non commercial) par
+          <strong>Denis Ret</strong>. Elle ne comporte aucune publicité, aucun abonnement payant et
+          aucun traceur publicitaire ou analytique.
+        </p>
+        <p>
+          Pour toute question relative à vos données ou à l’exercice de vos droits, vous pouvez
+          contacter le développeur à l’adresse :
+          <a href="mailto:ret84playstore@gmail.com">ret84playstore@gmail.com</a>
+          (également affichée sur la fiche Google Play de QR Sain).
+        </p>
+
+        <h2>2. Données traitées, finalités et bases légales (art. 6 du RGPD)</h2>
+        <ul>
+          <li>
+            <strong>Accès à la caméra et aux images importées :</strong> le décodage des QR codes
+            s’effectue <strong>100 % localement</strong> sur votre appareil (API navigateur
+            <code>BarcodeDetector</code> et bibliothèque <code>jsQR</code>). Aucune photo, capture ou
+            flux vidéo n’est enregistré, conservé ni envoyé sur Internet.<br />
+            <em>Base légale :</em> votre consentement explicite lors de l’autorisation système
+            d’accès à la caméra (révocable à tout moment dans les réglages de votre appareil).
+          </li>
+          <li>
+            <strong>Texte des liens HTTP/HTTPS extraits d’un QR code :</strong> lorsque vous
+            scannez ou saisissez une URL web, celle-ci est transmise en HTTPS au serveur d’analyse
+            de QR Sain uniquement pour vérifier d’éventuelles redirections et interroger des bases
+            publiques gratuites de cybersécurité (URLhaus, PhishStats, flux mis en cache OpenPhish,
+            Cloudflare Security DNS 1.1.1.2, Quad9 DNS, DNS4EU Protective, Control D Malware DNS,
+            Google Public DNS en secours de référence et RDAP). Les résolveurs DNS injoignables dans
+            votre pays (ex. Quad9 en France ou Cloudflare 1.1.1.1 en Belgique) sont automatiquement
+            ignorés. Les QR codes ne contenant pas de lien web (texte brut, Wi-Fi, vCard, SMS,
+            téléphone) ne déclenchent aucune interrogation externe.<br />
+            <em>Base légale :</em> exécution du service demandé par l’utilisateur (art. 6.1.b du
+            RGPD).
+          </li>
+          <li>
+            <strong>Historique et préférences locales :</strong> l’historique de vos analyses
+            (limité aux 30 plus récentes), votre choix de langue (FR/EN) et votre thème
+            (clair/sombre) sont enregistrés uniquement sur votre appareil via le stockage local du
+            navigateur (<code>localStorage</code>).<br />
+            <em>Base légale :</em> stockage technique strictement nécessaire au fonctionnement du
+            service choisi par l’utilisateur (art. 82 de la loi Informatique et Libertés).
+          </li>
+        </ul>
+
+        <h2>3. Absence de compte, de cookies traceurs et de revente</h2>
+        <p>
+          QR Sain ne nécessite aucune création de compte, ne dépose aucun cookie publicitaire ou
+          statistique, ne réalise aucun profilage et ne vend ni ne loue aucune donnée à des tiers.
+        </p>
+
+        <h2>4. Destinataires et transferts techniques hors Union européenne</h2>
+        <p>
+          Les liens HTTP/HTTPS analysés à votre demande sont transmis en temps réel aux services
+          tiers gratuits chargés de détecter les menaces :
+        </p>
+        <ul>
+          <li><strong>URLhaus / abuse.ch</strong> (Suisse — pays reconnu adéquat par l’UE) ;</li>
+          <li>
+            <strong>DNS4EU Protective</strong> (Union européenne — résolveur DNS européen filtrant
+            conforme au RGPD) ;
+          </li>
+          <li>
+            <strong>Quad9 Threat DNS</strong> (Suisse — fondation à but non lucratif ;
+            automatiquement ignoré s’il est indisponible depuis votre pays) ;
+          </li>
+          <li>
+            <strong>Cloudflare Security DNS (1.1.1.2)</strong>, <strong>Control D Malware DNS</strong>,
+            <strong>Google Public DNS</strong> (résolution DNS de référence si besoin) et
+            <strong>PhishStats</strong> ;
+          </li>
+          <li>
+            <strong>Registres RDAP</strong> et serveurs cibles des redirections HTTP (uniquement
+            les en-têtes <code>HEAD</code>, sans exécution de la page), pouvant être hébergés hors de
+            l’Espace économique européen selon l’hébergeur du lien scanné.
+          </li>
+        </ul>
+
+        <h2>5. Durée de conservation</h2>
+        <ul>
+          <li>
+            <strong>Côté serveur QR Sain :</strong> aucune conservation. L’analyse s’effectue en
+            mémoire vive le temps de la requête puis est immédiatement oubliée (aucune base de
+            données d’historique côté serveur).
+          </li>
+          <li>
+            <strong>Sur votre appareil :</strong> l’historique local reste sur votre téléphone
+            jusqu’à ce que vous supprimiez une analyse individuellement, cliquiez sur
+            « Effacer l’historique » ou désinstalliez l’application.
+          </li>
+        </ul>
+
+        <h2>6. Vos droits (art. 15 à 22 du RGPD)</h2>
+        <p>
+          Conformément au RGPD, vous disposez d’un droit d’accès, de rectification, d’effacement, de
+          limitation, d’opposition et de portabilité de vos données. QR Sain ne conservant aucune
+          donnée nominative côté serveur, vous pouvez exercer directement :
+        </p>
+        <ul>
+          <li>
+            le <strong>droit d’accès et de portabilité</strong> via le bouton
+            « Exporter CSV » dans l’onglet Historique ;
+          </li>
+          <li>
+            le <strong>droit à l’effacement</strong> via la suppression individuelle ou le bouton
+            « Effacer l’historique ».
+          </li>
+        </ul>
+        <p>
+          Si vous estimez que vos droits ne sont pas respectés, vous pouvez introduire une
+          réclamation auprès de l’autorité française de protection des données, la
+          <strong>CNIL</strong> (Commission Nationale de l’Informatique et des Libertés —
+          <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">www.cnil.fr</a>,
+          3 Place de Fontenoy, TSA 80715, 75334 Paris Cedex 07).
+        </p>
+
+        <hr />
+
+        <h1>Privacy Policy (GDPR Summary — English)</h1>
+        <p class="meta">Last updated: December 16, 2026 · Data Controller: Denis Ret (France)</p>
+        <p>
+          QR Sain is a free, ad-free personal application with no user accounts and no tracking SDKs.
+          Camera frames and uploaded QR images are decoded 100% locally on your device and never
+          uploaded. When inspecting an HTTP/HTTPS link, only the URL text is checked in memory
+          (never stored in a server database) against free public threat feeds (URLhaus,
+          PhishStats, locally cached OpenPhish feed, Cloudflare 1.1.1.2, Quad9, DNS4EU Protective
+          [EU], Control D Malware DNS, Google Public DNS as baseline fallback, and RDAP). Regionally
+          unreachable DNS resolvers are skipped automatically. Your scan history (up to 30 entries)
+          and preferences remain strictly on your device in <code>localStorage</code> and can be
+          exported to CSV or deleted at any time. Contact:
+          <a href="mailto:ret84playstore@gmail.com">ret84playstore@gmail.com</a>. Under EU GDPR, French
+          supervisory authority complaints may be addressed to the CNIL
+          (<a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">www.cnil.fr</a>).
+        </p>
+      </main>
+    </div>
+  </body>
+</html>
